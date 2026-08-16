@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VEXTRA Admin | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <a href="index.html" class="brand">
+
+        <span class="brand-icon">V</span>
+
+        <span>
+            VEXTRA <b>IGCSE HUB</b>
+        </span>
+
+    </a>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="past-papers.html">
+            Past Papers
+        </a>
+
+        <a href="percentage.html">
+            Calculator
+        </a>
+
+        <a href="pro.html">
+            PRO
+        </a>
+
+        <a class="active" href="admin.html">
+            Admin
+        </a>
+
+    </nav>
+
+</header>
+
+
+<main class="container page">
+
+
+    <!-- HERO -->
+
+    <section class="page-hero">
+
+        <span class="eyebrow">
+            VEXTRA ADMIN PANEL
+        </span>
+
+        <h1>
+            Admin
+            <span>Dashboard.</span>
+        </h1>
+
+        <p>
+            Temporary administration dashboard for the
+            VEXTRA IGCSE HUB project.
+        </p>
+
+    </section>
+
+
+    <!-- STATUS -->
+
+    <section class="grid three">
+
+
+        <article class="card">
+
+            <div class="icon">
+                📚
+            </div>
+
+            <h3>
+                Past Papers
+            </h3>
+
+            <p>
+                Manage the past papers and study resources
+                available on the website.
+            </p>
+
+            <a
+                href="past-papers.html"
+                class="btn secondary"
+            >
+                OPEN
+            </a>
+
+        </article>
+
+
+        <article class="card">
+
+            <div class="icon">
+                👥
+            </div>
+
+            <h3>
+                Team
+            </h3>
+
+            <p>
+                Access the temporary VEXTRA team
+                management area.
+            </p>
+
+            <a
+                href="team.html"
+                class="btn secondary"
+            >
+                TEAM AREA
+            </a>
+
+        </article>
+
+
+        <article class="card">
+
+            <div class="icon">
+                ⚙️
+            </div>
+
+            <h3>
+                Settings
+            </h3>
+
+            <p>
+                Website settings and advanced controls
+                will be added later.
+            </p>
+
+            <button
+                class="btn secondary"
+                onclick="comingSoon()"
+            >
+                COMING SOON
+            </button>
+
+        </article>
+
+
+    </section>
+
+
+    <!-- ADMIN PANEL -->
+
+    <section class="section">
+
+        <div class="panel">
+
+            <span class="eyebrow">
+                SYSTEM STATUS
+            </span>
+
+            <h2 style="margin-top:10px;">
+                VEXTRA System
+            </h2>
+
+
+            <div style="
+                margin-top:20px;
+                display:grid;
+                gap:12px;
+            ">
+
+
+                <div class="card">
+
+                    <strong>
+                        🟢 Website
+                    </strong>
+
+                    <p class="muted">
+                        Online
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <strong>
+                        🟢 Past Papers
+                    </strong>
+
+                    <p class="muted">
+                        System available
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <strong>
+                        🟡 Database
+                    </strong>
+
+                    <p class="muted">
+                        Not connected yet
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+
+                    <strong>
+                        🟡 Authentication
+                    </strong>
+
+                    <p class="muted">
+                        Front-end demo authentication
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- QUICK ACTIONS -->
+
+    <section class="section">
+
+        <div class="section-head">
+
+            <h2>
+                Quick
+                <span>Actions</span>
+            </h2>
+
+            <p class="muted">
+                Temporary shortcuts for development.
+            </p>
+
+        </div>
+
+
+        <div class="grid three">
+
+            <a
+                href="index.html"
+                class="card"
+                style="text-decoration:none;"
+            >
+
+                <div class="icon">
+                    🏠
+                </div>
+
+                <h3>
+                    Website Home
+                </h3>
+
+                <p>
+                    Return to the main VEXTRA website.
+                </p>
+
+            </a>
+
+
+            <a
+                href="past-papers.html"
+                class="card"
+                style="text-decoration:none;"
+            >
+
+                <div class="icon">
+                    📄
+                </div>
+
+                <h3>
+                    Past Papers
+                </h3>
+
+                <p>
+                    Open the current past papers section.
+                </p>
+
+            </a>
+
+
+            <a
+                href="pro.html"
+                class="card"
+                style="text-decoration:none;"
+            >
+
+                <div class="icon">
+                    💎
+                </div>
+
+                <h3>
+                    VEXTRA PRO
+                </h3>
+
+                <p>
+                    Open the PRO plans and features.
+                </p>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOGOUT -->
+
+    <section class="section">
+
+        <div class="panel">
+
+            <h3>
+                Administrator Session
+            </h3>
+
+            <p class="muted" style="margin-top:6px;">
+                You are currently viewing the temporary
+                VEXTRA administrator dashboard.
+            </p>
+
+            <div style="margin-top:20px;">
+
+                <button
+                    class="btn primary"
+                    onclick="logoutAdmin()"
+                >
+                    LOG OUT
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<footer>
+
+    <b>
+        VEXTRA IGCSE HUB
+    </b>
+
+    <span>
+        ©️ 2026 VEXTRA IGCSE HUB
+    </span>
+
+</footer>
+
+
+<script>
+
+function comingSoon() {
+
+    alert(
+        "🚀 This VEXTRA Admin feature is coming soon!"
+    );
+
+}
+
+
+function logoutAdmin() {
+
+    window.location.href =
+        "admin-login.html";
+
+}
+
+</script>
+
+</body>
+</html>

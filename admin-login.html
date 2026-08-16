@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login | VEXTRA IGCSE HUB</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<main class="auth-wrap">
+
+    <section class="auth-card">
+
+        <div class="brand-icon">V</div>
+
+        <span class="eyebrow">VEXTRA ADMIN</span>
+
+        <h1>Admin Login</h1>
+
+        <p>
+            Enter your VEXTRA administrator credentials
+            to access the admin area.
+        </p>
+
+        <label for="adminUser">Username</label>
+        <input
+            id="adminUser"
+            type="text"
+            placeholder="Enter admin username"
+            autocomplete="username"
+        >
+
+        <label for="adminPass">Password</label>
+        <input
+            id="adminPass"
+            type="password"
+            placeholder="Enter admin password"
+            autocomplete="current-password"
+        >
+
+        <button
+            class="btn primary"
+            type="button"
+            onclick="VEXTRA.adminLogin()"
+        >
+            LOGIN
+        </button>
+
+        <small id="adminMsg"></small>
+
+        <a href="index.html">← Back Home</a>
+
+    </section>
+
+</main>
+
+<script>
+const ADMIN_USERNAME = "VEXTRA_ADMIN";
+const ADMIN_PASSWORD = "VEXTRA2026";
+
+window.VEXTRA = window.VEXTRA || {};
+
+VEXTRA.adminLogin = function () {
+
+    const username = document.getElementById("adminUser").value.trim();
+    const password = document.getElementById("adminPass").value;
+    const message = document.getElementById("adminMsg");
+
+    if (username === ADMIN_USERNAME && password === ADMIN_PASSWORD) {
+
+        message.textContent = "Login successful! Opening Admin Panel...";
+        message.style.color = "#22c55e";
+
+        setTimeout(() => {
+            window.location.href = "admin.html";
+        }, 700);
+
+    } else {
+
+        message.textContent = "Incorrect username or password.";
+        message.style.color = "#ef4444";
+
+    }
+};
+</script>
+
+</body>
+</html>
